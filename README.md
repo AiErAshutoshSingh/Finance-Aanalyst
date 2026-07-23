@@ -15,41 +15,33 @@ A modern, responsive, and data-driven <b>Finance Analyst Portfolio</b> built wit
 <div align="center">
 
 ## 📊 Dashboard Overview
-<img src="./assets/f1.png" alt="Finance Dashboard" width="900"/>
+<img src="fin22.png" alt="Finance Dashboard" width="900"/>
 
 ---
 
 ## 📈 Market Analysis
-<img src="./assets/f2.png" alt="Market Analysis" width="900"/>
+<img src="fin33.png" alt="Market Analysis" width="900"/>
 
 ---
 
 ## 💰 Financial Performance
-<img src="./assets/f3.png" alt="Financial Performance Dashboard" width="900"/>
+<img src="fin44.png" alt="Financial Performance Dashboard" width="900"/>
 
 ---
 
 ## 📉 Stock & Investment Analytics
-<img src="./assets/f4.png" alt="Investment Analytics" width="900"/>
+<img src="fin5.png" alt="Investment Analytics" width="900"/>
 
 ---
 
 ## 📑 Financial Reports
-<img src="./assets/f5.png" alt="Financial Reports" width="900"/>
+<img src="fin66.png" alt="Financial Reports" width="900"/>
 
 ---
 
 ## 💹 Forecasting & Risk Analysis
-<img src="./assets/f6.png" alt="Forecasting Dashboard" width="900"/>
+<img src="fin77.png" alt="Forecasting Dashboard" width="900"/>
 
----
-
-## 📞 Contact & Professional Profile
-<img src="./assets/f7.png" alt="Contact Section" width="900"/>
-
-</div>
-
----
 
 # 🚀 Features
 
@@ -98,8 +90,3 @@ Preview production build:
 npm run preview
 ```
 
----
-
-# 📄 License
-
-This project is available for learning, portfolio, and professional showcase purposes.
